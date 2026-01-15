@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "460594455404",
+    "project_id": "medicinetracker-7aeb0",
+    "storage_bucket": "medicinetracker-7aeb0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460594455404:android:f8fe0443cc86b96beb0949",
+        "android_client_info": {
+          "package_name": "com.example.medicinetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMMcBmKxOUkAF-OAwfIgi5-FL8Y03yTJc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
